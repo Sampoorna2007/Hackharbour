@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dynamic Time Example</title>
+  <script>
+    function showTime() {
+      var now = new Date();
+      document.getElementById('time').innerText = 'Current time: ' + now.toLocaleTimeString();
+    }
+    setInterval(showTime, 1000); // Update every second
+  </script>
+</head>
+<body onload="showTime()">
+  <h1>Welcome!</h1>
+  <p id="time"></p>
+</body>
+</html>
