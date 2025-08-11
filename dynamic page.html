@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dynamic Page Example (Frontend Only)</title>
+  <script>
+    function showMessage() {
+      var name = document.getElementById('username').value;
+      document.getElementById('message').innerText = 'Welcome, ' + name + '!';
+    }
+  </script>
+</head>
+<body>
+  <input type="text" id="username" placeholder="Enter your name">
+  <button onclick="showMessage()">Submit</button>
+  <h1 id="message"></h1>
+</body>
+</html>
